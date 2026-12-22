@@ -1,0 +1,2 @@
+# 本仓库仅包含小文件（<10MB）
+# 大文件（bin/ 和 lib/ 中的二进制）通过下载脚本分发，见 download-large-files.sh
